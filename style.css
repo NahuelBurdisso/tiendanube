@@ -1,0 +1,72 @@
+:root {
+  --ink: #16202b;
+  --muted: #5b6774;
+  --line: #e3e7ec;
+  --bg: #fbfbf9;
+  --card: #ffffff;
+  --accent: #1f5fd1;
+  --accent-ink: #ffffff;
+  --warm: #f4efe6;
+  --radius: 12px;
+  --max: 760px;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+a { color: var(--accent); }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+header.top { border-bottom: 1px solid var(--line); background: var(--card); }
+header.top .wrap { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 14px; padding-bottom: 14px; flex-wrap: wrap; }
+header.top .name { font-weight: 700; text-decoration: none; color: var(--ink); }
+header.top nav { display: flex; gap: 16px; flex-wrap: wrap; font-size: 15px; }
+header.top nav a { text-decoration: none; color: var(--muted); }
+header.top nav a:hover { color: var(--ink); }
+.hero { padding: 56px 0 40px; }
+.eyebrow { font-size: 14px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+h1 { font-size: clamp(30px, 6vw, 44px); line-height: 1.12; margin: 0 0 16px; letter-spacing: -.01em; }
+h2 { font-size: 26px; line-height: 1.2; margin: 48px 0 14px; }
+h3 { font-size: 19px; margin: 26px 0 8px; }
+.lead { font-size: 19px; color: var(--muted); margin: 0 0 28px; }
+.price { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin: 0 0 18px; }
+.price strong { font-size: 34px; }
+.price span { color: var(--muted); font-size: 15px; }
+.btn { display: inline-block; background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: 600; padding: 14px 22px; border-radius: 10px; min-height: 48px; }
+.btn:hover { filter: brightness(1.08); }
+.btn.secondary { background: transparent; color: var(--accent); border: 1.5px solid var(--accent); }
+.actions { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.note { font-size: 14px; color: var(--muted); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; margin: 16px 0; }
+.card.warm { background: var(--warm); border-color: #e9dfcd; }
+ul.check { list-style: none; padding: 0; margin: 0; }
+ul.check li { padding-left: 28px; position: relative; margin: 10px 0; }
+ul.check li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--accent); font-weight: 700; }
+ol.steps { padding-left: 22px; }
+ol.steps li { margin: 10px 0; }
+.badge { display: inline-block; font-size: 13px; font-weight: 600; background: #e8f0fe; color: #1a4fb0; border-radius: 999px; padding: 4px 12px; margin-bottom: 14px; }
+details { border-bottom: 1px solid var(--line); padding: 14px 0; }
+details summary { cursor: pointer; font-weight: 600; list-style: none; }
+details summary::-webkit-details-marker { display: none; }
+details summary::after { content: "+"; float: right; color: var(--muted); }
+details[open] summary::after { content: "–"; }
+details p { margin: 10px 0 0; color: var(--muted); }
+table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 12px 0; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 13px; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+.table-scroll { overflow-x: auto; }
+code { font: 14px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; background: #eef1f4; padding: 2px 6px; border-radius: 6px; }
+footer { border-top: 1px solid var(--line); margin-top: 64px; padding: 28px 0 40px; font-size: 14px; color: var(--muted); }
+footer a { color: var(--muted); }
+.sources { font-size: 14px; color: var(--muted); }
+.sources li { margin: 4px 0; }
+@media (max-width: 560px) {
+  body { font-size: 16px; }
+  .hero { padding: 36px 0 28px; }
+  h2 { font-size: 22px; margin-top: 40px; }
+  .btn { width: 100%; text-align: center; }
+  .card { padding: 18px; }
+}

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Migrar a Tiendanube sin perder el SEO · Guía paso a paso</title>
+<meta name="description" content="Guía práctica para pasar tu tienda online a Tiendanube conservando el posicionamiento en Google: inventario de URLs, redireccionamientos 301, dominio y control posterior.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="name" href="../">Nahuel Burdisso</a>
+    <nav>
+      <a href="../">Auditoría</a>
+      <a href="#checklist">Checklist</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <span class="badge">Tiendanube Partner Silver</span>
+    <p class="eyebrow">Guía gratuita</p>
+    <h1>Migrar a Tiendanube sin perder el SEO</h1>
+    <p class="lead">El tráfico de Google se pierde en una migración cuando las direcciones viejas dejan de existir y nadie le avisa a Google a dónde se mudaron. Esta guía es el orden de trabajo para que eso no pase.</p>
+  </section>
+
+  <h2>1. Antes de tocar nada: el inventario</h2>
+  <p>Armá una planilla con todas las direcciones de tu tienda actual. Es la base de todo lo demás.</p>
+  <ul class="check">
+    <li><strong>Productos, categorías y páginas</strong> (contacto, envíos, nosotros). El sitemap de tu tienda actual suele tener la lista completa.</li>
+    <li><strong>Las que traen tráfico:</strong> en Google Search Console, el informe de rendimiento te dice qué páginas reciben clics. Esas son las que no te podés equivocar.</li>
+    <li><strong>Título y descripción SEO</strong> de cada una, para copiarlos tal cual.</li>
+  </ul>
+
+  <h2>2. Pasar el catálogo</h2>
+  <p>Cargá los productos en Tiendanube conservando nombres, descripciones, títulos y descripciones SEO. Si venís de otra plataforma, hay aplicaciones de migración: por ejemplo, <a href="https://www.tiendanube.com/tienda-aplicaciones-nube/automagico-by-empreender" rel="noopener">Automágico</a> dice migrar también el título y la descripción SEO y generar la planilla de direcciones viejas y nuevas.</p>
+  <p>Mantené las palabras clave en títulos, direcciones y descripciones, como recomienda la <a href="https://www.tiendanube.com/blog/migrar-tienda-online/" rel="noopener">guía de migración de Tiendanube</a>.</p>
+
+  <h2>3. El mapa de redirecciones</h2>
+  <p>A tu planilla sumale una columna: la dirección nueva en Tiendanube para cada dirección vieja.</p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Caso</th><th>A dónde redirigir</th></tr></thead>
+      <tbody>
+        <tr><td>Producto que sigue</td><td>El mismo producto en Tiendanube</td></tr>
+        <tr><td>Producto discontinuado</td><td>Un producto similar; si no hay, su categoría</td></tr>
+        <tr><td>Categoría</td><td>La categoría equivalente</td></tr>
+        <tr><td>Página institucional</td><td>Su equivalente (envíos, contacto, etc.)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">Evitá mandar todo a la página de inicio: para Google no es la misma página.</p>
+
+  <h2>4. Cargar los redireccionamientos 301</h2>
+  <p>En el panel: <strong>Configuración › Redireccionamientos 301</strong>. Según la <a href="https://ayuda.tiendanube.com/es_ES/123373-redireccionamiento-301/que-es-el-redireccionamiento--y-como-lo-uso" rel="noopener">ayuda de Tiendanube</a>:</p>
+  <ul class="check">
+    <li>En “Vieja URL” y “Nueva URL” va <strong>solo la ruta, sin el dominio</strong>, empezando con una barra. Por ejemplo: <code>/ropa/musculosa</code> → <code>/categorias/ropa/musculosa</code>.</li>
+    <li>Esta herramienta <strong>no sirve para cambiar de dominio</strong>: redirige rutas dentro de tu tienda.</li>
+  </ul>
+  <p>Revisá cada ruta antes de guardar. En la comunidad de Tiendanube hay casos de redirecciones en bucle por una barra de más (<code>//</code>).</p>
+
+  <h2>5. El dominio</h2>
+  <p>Lo más simple para el SEO es <strong>conservar el mismo dominio</strong> y apuntarlo a Tiendanube. Así las direcciones viejas siguen llegando a tu tienda y los 301 de la sección anterior hacen el resto. Si además cambiás de dominio, necesitás redirigir el dominio viejo desde donde lo tengas registrado.</p>
+
+  <h2>6. Después de publicar</h2>
+  <ul class="check">
+    <li>Probá a mano una muestra de direcciones viejas, empezando por las que más tráfico traían: tienen que llegar a la página correcta, no a un error.</li>
+    <li>En Google Search Console, enviá el sitemap de la tienda nueva.</li>
+    <li>Durante las semanas siguientes, revisá en Search Console las páginas con error 404 y sumá los 301 que falten.</li>
+    <li>Revisá que los enlaces internos (menú, banners, textos) apunten a las direcciones nuevas.</li>
+  </ul>
+
+  <h2 id="checklist">Checklist</h2>
+  <div class="card">
+    <ol class="steps">
+      <li>Planilla con todas las direcciones viejas, su tráfico y su SEO.</li>
+      <li>Catálogo cargado con nombres, descripciones y SEO conservados.</li>
+      <li>Mapa vieja → nueva para cada dirección.</li>
+      <li>301 cargados en Configuración › Redireccionamientos 301 (solo rutas, con barra inicial).</li>
+      <li>Dominio apuntado a Tiendanube.</li>
+      <li>Muestra de direcciones viejas probada a mano.</li>
+      <li>Sitemap enviado y 404 revisados en Search Console.</li>
+    </ol>
+  </div>
+
+  <div class="card warm">
+    <h3 style="margin-top:0">¿Todavía no tenés Tiendanube?</h3>
+    <p><a href="https://www.tiendanube.com/" data-referral="placeholder" rel="noopener">Creá tu tienda en Tiendanube</a>. Y si ya migraste y querés saber dónde se te escapa plata, mirá la <a href="../">auditoría a precio fijo</a>.</p>
+  </div>
+
+  <h3>Fuentes</h3>
+  <ul class="sources">
+    <li><a href="https://ayuda.tiendanube.com/es_ES/123373-redireccionamiento-301/que-es-el-redireccionamiento--y-como-lo-uso" rel="noopener">Tiendanube · ¿Qué es el redireccionamiento 301 y cómo lo uso?</a></li>
+    <li><a href="https://www.tiendanube.com/blog/migrar-tienda-online/" rel="noopener">Tiendanube · Migrar tienda online</a></li>
+    <li><a href="https://www.tiendanube.com/tienda-aplicaciones-nube/automagico-by-empreender" rel="noopener">Tienda de aplicaciones · Automágico</a></li>
+    <li><a href="https://comunidad.tiendanube.com/t/redireccionamientos-301-la-pagina-no-esta-redirigiendo-adecuadamente/176" rel="noopener">Comunidad Nube · Redireccionamientos 301 que no redirigen</a></li>
+  </ul>
+</main>
+
+<footer>
+  <div class="wrap">
+    Nahuel Burdisso · Tiendanube Partner Silver · <a href="mailto:nahuelburdisso@hotmail.com">nahuelburdisso@hotmail.com</a>
+  </div>
+</footer>
+</body>
+</html>
