@@ -2,67 +2,111 @@
 <html lang="es-AR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%231f5fd1%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2216%22 font-family=%22Arial%22 font-weight=%22700%22 fill=%22white%22 text-anchor=%22middle%22%3ENB%3C/text%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cómo me das acceso de solo lectura · Auditoría Tiendanube</title>
 <meta name="description" content="Qué necesito para tu auditoría y cómo darme acceso de solo lectura a tu Tiendanube sin pasarme tu contraseña.">
+<link rel="canonical" href="https://nahuelburdisso.github.io/tiendanube/acceso/">
+<meta name="theme-color" content="#eceef6">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Nahuel Burdisso">
+<meta property="og:title" content="Cómo me das acceso de solo lectura · Auditoría Tiendanube">
+<meta property="og:description" content="Qué necesito para tu auditoría y cómo darme acceso de solo lectura a tu Tiendanube sin pasarme tu contraseña.">
+<meta property="og:url" content="https://nahuelburdisso.github.io/tiendanube/acceso/">
+<meta property="og:image" content="https://nahuelburdisso.github.io/tiendanube/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Titular «Dónde está perdiendo plata tu Tiendanube, con números» junto a un ticket de ejemplo con montos ficticios de una tienda demo.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../style.css">
+<script src="../site.js" defer></script>
 </head>
 <body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="top">
   <div class="wrap">
-    <a class="name" href="../">Nahuel Burdisso</a>
-    <nav>
+    <a class="nombre" href="../">Nahuel Burdisso</a>
+    <nav aria-label="Principal">
       <a href="../">Auditoría</a>
       <a href="../migrar-a-tiendanube/">Guía de migración</a>
     </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <p class="eyebrow">Auditoría · después de pagar</p>
-    <h1>Cómo me das acceso de solo lectura</h1>
-    <p class="lead">Dos pasos: me contás un poco de tu tienda por mail y autorizás una aplicación desde tu panel. Nunca te voy a pedir tu contraseña.</p>
-  </section>
+<main id="contenido">
+  <div class="wrap">
+    <section class="hero col">
+      <p class="rotulo">Auditoría · después de pagar</p>
+      <h1>Cómo me das acceso de <mark>solo lectura</mark></h1>
+      <p class="lead">Dos pasos: me contás un poco de tu tienda por mail y autorizás una aplicación desde tu panel. Nunca te voy a pedir tu contraseña.</p>
+    </section>
 
-  <h2>1. Mandame este mail</h2>
-  <p>Escribime a <a href="mailto:nahuelburdisso@hotmail.com?subject=Auditor%C3%ADa%20Tiendanube">nahuelburdisso@hotmail.com</a> con:</p>
-  <div class="card">
-    <ol class="steps">
-      <li>La dirección de tu tienda (por ejemplo, <code>tumarca.mitiendanube.com</code> o tu dominio).</li>
-      <li>El comprobante de pago de MercadoPago.</li>
-      <li>Qué querés entender mejor: ventas, carritos, catálogo, SEO, márgenes o “todo”.</li>
-      <li>Si ofrecés descuento por transferencia, qué porcentaje y con qué medio de pago.</li>
-      <li>Si hubo algo raro en tus ventas (una promo grande, un mes sin stock, un cambio de precios) para no confundirlo con una tendencia.</li>
-    </ol>
+    <section class="seccion col" aria-labelledby="h-mail">
+      <h2 id="h-mail">1. Mandame este mail</h2>
+      <p>Escribime a <a href="mailto:nahuelburdisso@hotmail.com?subject=Auditor%C3%ADa%20Tiendanube">nahuelburdisso@hotmail.com</a> con:</p>
+      <div class="papel">
+        <ol class="pasos">
+          <li>La dirección de tu tienda (por ejemplo, <code>tumarca.mitiendanube.com</code> o tu dominio).</li>
+          <li>El comprobante de pago de MercadoPago.</li>
+          <li>Qué querés entender mejor: ventas, carritos, catálogo, SEO, márgenes o “todo”.</li>
+          <li>Si ofrecés descuento por transferencia, qué porcentaje y con qué medio de pago.</li>
+          <li>Si hubo algo raro en tus ventas (una promo grande, un mes sin stock, un cambio de precios) para no confundirlo con una tendencia.</li>
+        </ol>
+      </div>
+      <div class="acciones">
+        <a class="btn" href="mailto:nahuelburdisso@hotmail.com?subject=Auditor%C3%ADa%20Tiendanube&amp;body=Hola%20Nahuel%2C%0D%0A%0D%0A1.%20Direcci%C3%B3n%20de%20la%20tienda%3A%0D%0A2.%20Comprobante%20de%20pago%20de%20MercadoPago%3A%20%28adjunto%29%0D%0A3.%20Qu%C3%A9%20quiero%20entender%20mejor%20%28ventas%2C%20carritos%2C%20cat%C3%A1logo%2C%20SEO%2C%20m%C3%A1rgenes%20o%20todo%29%3A%0D%0A4.%20Descuento%20por%20transferencia%20%28porcentaje%20y%20medio%20de%20pago%29%3A%0D%0A5.%20Algo%20raro%20en%20mis%20ventas%20%28una%20promo%20grande%2C%20un%20mes%20sin%20stock%2C%20un%20cambio%20de%20precios%29%3A%0D%0A">Escribir el mail</a>
+      </div>
+    </section>
+
+    <section class="seccion col" aria-labelledby="h-app">
+      <h2 id="h-app">2. Autorizá la aplicación</h2>
+      <ol class="pasos">
+        <li>Te respondo con un <strong>link de autorización</strong> de Tiendanube.</li>
+        <li>Lo abrís con la sesión iniciada en el panel de tu tienda.</li>
+        <li>Tiendanube te muestra los permisos que pide la aplicación: tienen que ser <strong>solo de lectura</strong> (ver productos, pedidos, clientes, cupones y envíos). Si ves alguno de escritura, no aceptes y avisame.</li>
+        <li>Aceptás. Con eso ya puedo leer los datos; no puedo modificar nada.</li>
+      </ol>
+    </section>
+
+    <section class="seccion col" aria-labelledby="h-cortar">
+      <div class="papel-2">
+        <h2 id="h-cortar">Cómo cortar el acceso</h2>
+        <p>Cuando recibas el informe, o cuando quieras, desinstalá la aplicación desde la sección de aplicaciones de tu panel. El acceso se corta en ese momento.</p>
+      </div>
+    </section>
+
+    <section class="seccion col" aria-labelledby="h-nunca">
+      <h2 id="h-nunca">Lo que nunca te voy a pedir</h2>
+      <ul class="nunca">
+        <li><span>Tu contraseña de Tiendanube.</span></li>
+        <li><span>Códigos de verificación.</span></li>
+        <li><span>Datos de tarjeta, CBU o claves de MercadoPago.</span></li>
+      </ul>
+      <p class="nota">Si alguien te pide alguna de estas cosas en mi nombre, no es de mi parte.</p>
+    </section>
+
+    <section class="seccion col" aria-label="Volver a la auditoría">
+      <div class="acciones">
+        <a class="btn" href="https://mpago.la/28VdXB9" rel="noopener">Pagar con MercadoPago</a>
+        <a class="btn sec" href="../">Volver a la auditoría</a>
+      </div>
+    </section>
   </div>
-
-  <h2>2. Autorizá la aplicación</h2>
-  <ol class="steps">
-    <li>Te respondo con un <strong>link de autorización</strong> de Tiendanube.</li>
-    <li>Lo abrís con la sesión iniciada en el panel de tu tienda.</li>
-    <li>Tiendanube te muestra los permisos que pide la aplicación: tienen que ser <strong>solo de lectura</strong> (ver productos, pedidos, clientes, cupones y envíos). Si ves alguno de escritura, no aceptes y avisame.</li>
-    <li>Aceptás. Con eso ya puedo leer los datos; no puedo modificar nada.</li>
-  </ol>
-
-  <div class="card warm">
-    <h3 style="margin-top:0">Cómo cortar el acceso</h3>
-    <p>Cuando recibas el informe, o cuando quieras, desinstalá la aplicación desde la sección de aplicaciones de tu panel. El acceso se corta en ese momento.</p>
-  </div>
-
-  <h2>Lo que nunca te voy a pedir</h2>
-  <ul class="check">
-    <li>Tu contraseña de Tiendanube.</li>
-    <li>Códigos de verificación.</li>
-    <li>Datos de tarjeta, CBU o claves de MercadoPago.</li>
-  </ul>
-  <p class="note">Si alguien te pide alguna de estas cosas en mi nombre, no es de mi parte.</p>
 </main>
 
-<footer>
+<footer class="pie-sitio">
   <div class="wrap">
-    Nahuel Burdisso · Tiendanube Partner Silver · <a href="mailto:nahuelburdisso@hotmail.com">nahuelburdisso@hotmail.com</a>
+    <p>Nahuel Burdisso · Tiendanube Partner Silver · <a href="mailto:nahuelburdisso@hotmail.com">nahuelburdisso@hotmail.com</a></p>
+    <nav aria-label="Sitio">
+      <a href="../">Auditoría</a>
+      <a href="./">Cómo dar acceso</a>
+      <a href="../migrar-a-tiendanube/">Guía de migración</a>
+      <a href="../kit/">Kit para agencias</a>
+      <a href="../muestra/informe-muestra-tienda-demo.pdf">Informe de muestra</a>
+    </nav>
   </div>
 </footer>
 </body>

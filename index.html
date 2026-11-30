@@ -2,113 +2,211 @@
 <html lang="es-AR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%231f5fd1%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2216%22 font-family=%22Arial%22 font-weight=%22700%22 fill=%22white%22 text-anchor=%22middle%22%3ENB%3C/text%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Auditoría de tu tienda Tiendanube con números · Nahuel Burdisso</title>
 <meta name="description" content="Auditoría a precio fijo de tu tienda Tiendanube: dónde se pierde plata (carritos, pedidos sin pagar, catálogo, SEO) y cuánto vale cada mejora, con sus supuestos. ARS 99.000.">
+<link rel="canonical" href="https://nahuelburdisso.github.io/tiendanube/">
+<meta name="theme-color" content="#eceef6">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Nahuel Burdisso">
+<meta property="og:title" content="Dónde está perdiendo plata tu Tiendanube, con números">
+<meta property="og:description" content="Auditoría a precio fijo de tu tienda Tiendanube: dónde se pierde plata (carritos, pedidos sin pagar, catálogo, SEO) y cuánto vale cada mejora, con sus supuestos. ARS 99.000.">
+<meta property="og:url" content="https://nahuelburdisso.github.io/tiendanube/">
+<meta property="og:image" content="https://nahuelburdisso.github.io/tiendanube/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Titular «Dónde está perdiendo plata tu Tiendanube, con números» junto a un ticket de ejemplo con montos ficticios de una tienda demo.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
 </head>
 <body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="top">
   <div class="wrap">
-    <a class="name" href="./">Nahuel Burdisso</a>
-    <nav>
-      <a href="#que-recibis">Qué recibís</a>
+    <a class="nombre" href="./">Nahuel Burdisso</a>
+    <nav aria-label="Principal">
+      <a href="#muestra">Muestra</a>
       <a href="#como-funciona">Cómo funciona</a>
       <a href="#preguntas">Preguntas</a>
-      <a href="migrar-a-tiendanube/">Guía de migración</a>
-      <a href="kit/">Kit para agencias</a>
     </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <span class="badge">Tiendanube Partner Silver</span>
-    <p class="eyebrow">Auditoría de tienda · precio fijo</p>
-    <h1>Dónde está perdiendo plata tu Tiendanube, con números</h1>
-    <p class="lead">Leo los datos reales de tu tienda (pedidos, productos, clientes, cupones) y te entrego un informe en PDF con cada mejora posible, cuánto podría sumar y qué supuesto hay detrás de ese número.</p>
-    <div class="price">
-      <strong>ARS 99.000</strong>
-      <span>pago único · referencia ≈ USD 59 al dólar MEP del 26/11/2026</span>
-    </div>
-    <div class="actions">
-      <a class="btn" href="https://mpago.la/28VdXB9" rel="noopener">Pagar con MercadoPago</a>
-      <a class="btn secondary" href="acceso/">Cómo me das acceso</a>
-    </div>
-    <p class="note">¿Pagás desde fuera de Argentina? Escribime a <a href="mailto:nahuelburdisso@hotmail.com">nahuelburdisso@hotmail.com</a> y lo resolvemos.</p>
-  </section>
+<main id="contenido">
+  <div class="wrap">
+    <section class="hero-landing" aria-labelledby="titulo">
+      <div>
+        <span class="sello">Tiendanube Partner Silver</span>
+        <p class="rotulo">Auditoría de tienda · precio fijo</p>
+        <h1 id="titulo">Dónde está <mark>perdiendo plata</mark> tu Tiendanube, con números</h1>
+        <p class="lead">Leo los datos reales de tu tienda (pedidos, productos, clientes, cupones) y te entrego un informe en PDF con cada mejora posible, cuánto podría sumar y qué supuesto hay detrás de ese número.</p>
+        <div class="precio">
+          <strong>ARS 99.000</strong>
+          <span>pago único · referencia ≈ USD 59 al dólar MEP del 26/11/2026</span>
+        </div>
+        <div class="acciones" id="hero-acciones">
+          <a class="btn" href="https://mpago.la/28VdXB9" rel="noopener">Pagar con MercadoPago</a>
+          <a class="btn sec" href="acceso/">Cómo me das acceso</a>
+        </div>
+        <p class="nota">¿Pagás desde fuera de Argentina? Escribime a <a href="mailto:nahuelburdisso@hotmail.com">nahuelburdisso@hotmail.com</a> y lo resolvemos.</p>
+      </div>
 
-  <section id="que-recibis">
-    <h2>Qué recibís</h2>
-    <div class="card">
-      <ul class="check">
-        <li><strong>El motor de tus ventas:</strong> facturación por año y por mes, y cómo te pagan (medios de pago).</li>
-        <li><strong>Las fugas:</strong> carritos abandonados y pedidos que quedaron sin pagar, con su valor.</li>
-        <li><strong>Las palancas, en plata:</strong> recuperar carritos, subir el ticket promedio, la recompra, SEO, productos publicados que no venden, el descuento por transferencia y los pedidos sin pagar. Cada una con su fórmula y su supuesto a la vista.</li>
-        <li><strong>El estado del catálogo:</strong> productos sin descripción, sin imágenes, sin stock o con huecos de SEO.</li>
-        <li><strong>Supuestos y riesgos:</strong> una sección con la letra chica de cada número, para que puedas discutirlo.</li>
-      </ul>
-    </div>
-    <p class="note">Todo número del informe es una <strong>estimación</strong> calculada con tus datos y un supuesto explícito. No es una promesa de resultado.</p>
-    <p><a href="muestra/informe-muestra-tienda-demo.pdf">Ver un informe de muestra (PDF)</a> — hecho sobre una tienda demo con 40 pedidos de prueba: los montos son ficticios, sirve para ver qué trae el informe.</p>
-  </section>
+      <figure class="ticket-sombra" aria-label="Ejemplo ilustrativo con la tienda demo">
+        <div class="ticket">
+          <p class="ticket-titulo">AUDITORÍA · TIENDA DEMO</p>
+          <p class="ticket-sub">40 pedidos de prueba · 30/11/2026</p>
+          <p class="aviso">EJEMPLO · MONTOS FICTICIOS</p>
 
-  <section id="como-funciona">
-    <h2>Cómo funciona</h2>
-    <ol class="steps">
-      <li><strong>Pagás</strong> con el botón de MercadoPago.</li>
-      <li><strong>Me escribís</strong> a <a href="mailto:nahuelburdisso@hotmail.com">nahuelburdisso@hotmail.com</a> con la dirección de tu tienda y el comprobante. Las preguntas están en <a href="acceso/">la página de acceso</a>.</li>
-      <li><strong>Me das acceso de solo lectura</strong> autorizando una aplicación desde tu panel de Tiendanube. No necesito tu contraseña y no puedo modificar nada. <a href="acceso/">Paso a paso</a>.</li>
-      <li><strong>Recibís el PDF</strong> en hasta 5 días hábiles desde que tengo el acceso, y una respuesta por mail a tus dudas sobre el informe.</li>
-      <li><strong>Desinstalás la aplicación</strong> cuando quieras y el acceso se corta en ese momento.</li>
-    </ol>
-  </section>
+          <p class="rotulo" id="t-entro">LO QUE ENTRÓ</p>
+          <dl aria-labelledby="t-entro">
+            <div class="fila"><dt>Facturado<small>33 pedidos pagos</small></dt><dd>$ 1.978.500</dd></div>
+            <div class="fila"><dt>Ticket promedio</dt><dd>$ 59.955</dd></div>
+          </dl>
+          <hr class="corte">
+          <p class="rotulo" id="t-escapo">LO QUE SE ESCAPÓ</p>
+          <dl aria-labelledby="t-escapo">
+            <div class="fila fuga"><dt><b>Pedidos sin pagar</b><small>7 pedidos</small></dt><dd>− $ 352.000</dd></div>
+            <div class="fila fuga"><dt><b>Cancelados</b><small>1 pedido</small></dt><dd>− $ 137.000</dd></div>
+            <div class="fila fuga"><dt><b>Productos sin foto</b><small>3 de 3 publicados</small></dt><dd>3/3</dd></div>
+          </dl>
+          <hr class="corte">
+          <p class="rotulo">UNA PALANCA, CON SU SUPUESTO</p>
+          <div class="palanca">
+            <label for="palanca">Si recuperás el <b id="palanca-pct">10</b>% de los pedidos sin pagar</label>
+            <input id="palanca" type="range" min="0" max="30" step="1" value="10">
+            <div class="fila"><span class="sello chico">ESTIMACIÓN</span><output id="palanca-out" for="palanca">+ $ 35.200</output></div>
+          </div>
+          <div class="barras" aria-hidden="true"></div>
+          <p class="ticket-pie">Así se lee cada línea del informe.<br><a href="muestra/informe-muestra-tienda-demo.pdf">Ver la muestra completa (PDF)</a></p>
+        </div>
+      </figure>
+    </section>
+  </div>
 
-  <section id="preguntas">
-    <h2>Preguntas frecuentes</h2>
-    <details>
-      <summary>¿Necesitás mi contraseña?</summary>
-      <p>No. El acceso es por una aplicación que autorizás vos desde tu panel, con permisos de solo lectura. Nunca me pases tu contraseña.</p>
-    </details>
-    <details>
-      <summary>¿Vas a cambiar algo de mi tienda?</summary>
-      <p>No. Los permisos son de lectura: no puedo editar productos, precios, pedidos ni el diseño.</p>
-    </details>
-    <details>
-      <summary>¿Qué datos leés?</summary>
-      <p>Productos, pedidos, clientes, cupones y envíos. Los uso solo para armar tu informe y los borro al entregarlo.</p>
-    </details>
-    <details>
-      <summary>¿Me garantizás que voy a vender más?</summary>
-      <p>No. El informe te muestra dónde está la oportunidad y cuánto podría valer según un supuesto que podés ver y cambiar. Lo que pase después depende de lo que implementes.</p>
-    </details>
-    <details>
-      <summary>¿Sirve si mi tienda es chica o nueva?</summary>
-      <p>Sirve mejor con historial de ventas. Si tu tienda tiene pocos pedidos, escribime antes de pagar y te digo si vale la pena.</p>
-    </details>
-    <details>
-      <summary>¿Incluye implementar las mejoras?</summary>
-      <p>No, la auditoría es el diagnóstico. Si querés ayuda para implementar, lo cotizamos aparte.</p>
-    </details>
-    <details>
-      <summary>¿Y si todavía no tenés Tiendanube?</summary>
-      <p>Tengo una <a href="migrar-a-tiendanube/">guía para migrar sin perder el SEO</a>.</p>
-    </details>
-  </section>
+  <div class="wrap">
+    <section class="seccion col" id="que-recibis" aria-labelledby="h-que">
+      <h2 id="h-que">Qué recibís</h2>
+      <ol class="indice">
+        <li><span class="num" aria-hidden="true">01</span><p><strong>El motor de tus ventas:</strong> facturación por año y por mes, y cómo te pagan (medios de pago).</p></li>
+        <li><span class="num" aria-hidden="true">02</span><p><strong>Las fugas:</strong> carritos abandonados y pedidos que quedaron sin pagar, con su valor.</p></li>
+        <li><span class="num" aria-hidden="true">03</span><p><strong>Las palancas, en plata:</strong> recuperar carritos, subir el ticket promedio, la recompra, SEO, productos publicados que no venden, el descuento por transferencia y los pedidos sin pagar. Cada una con su fórmula y su supuesto a la vista.</p></li>
+        <li><span class="num" aria-hidden="true">04</span><p><strong>El estado del catálogo:</strong> productos sin descripción, sin imágenes, sin stock o con huecos de SEO.</p></li>
+        <li><span class="num" aria-hidden="true">05</span><p><strong>Supuestos y riesgos:</strong> una sección con la letra chica de cada número, para que puedas discutirlo.</p></li>
+      </ol>
+      <p class="nota">Todo número del informe es una <mark><strong>estimación</strong></mark> calculada con tus datos y un supuesto explícito. No es una promesa de resultado.</p>
+    </section>
 
-  <section>
-    <div class="card warm">
-      <h3 style="margin-top:0">¿Lo hacemos?</h3>
-      <p>ARS 99.000, pago único. Entrega en hasta 5 días hábiles desde el acceso.</p>
-      <a class="btn" href="https://mpago.la/28VdXB9" rel="noopener">Pagar con MercadoPago</a>
-    </div>
-  </section>
+    <section class="seccion col" id="muestra" aria-labelledby="h-muestra">
+      <h2 id="h-muestra">Informe de muestra</h2>
+      <p>Hecho sobre una tienda demo con 40 pedidos de prueba: los montos son ficticios, sirve para ver qué trae el informe.</p>
+      <div class="hojas">
+        <a class="portada" href="muestra/informe-muestra-tienda-demo.pdf"><img src="muestra/portada.jpg" width="720" height="1018" alt="Portada del informe de muestra de la tienda demo: «Dónde está la plata, y cómo capturarla»." loading="lazy" decoding="async"></a>
+        <a href="muestra/informe-muestra-tienda-demo.pdf"><img src="muestra/fugas.jpg" width="480" height="679" alt="Página «La plata que hoy se escapa» del informe de muestra, con montos ficticios." loading="lazy" decoding="async"></a>
+        <a href="muestra/informe-muestra-tienda-demo.pdf"><img src="muestra/palancas.jpg" width="480" height="679" alt="Página «Palancas para facturar más» del informe de muestra, con cada palanca y su supuesto." loading="lazy" decoding="async"></a>
+      </div>
+      <a class="btn sec" href="muestra/informe-muestra-tienda-demo.pdf">Ver un informe de muestra (PDF)</a>
+    </section>
+
+    <section class="seccion" id="como-funciona" aria-labelledby="h-como">
+      <h2 id="h-como">Cómo funciona</h2>
+      <div class="etapas">
+        <div class="etapa">
+          <h3>Pago <span aria-hidden="true">→</span></h3>
+          <ol class="pasos" start="1">
+            <li><strong>Pagás</strong> con el botón de MercadoPago.</li>
+            <li><strong>Me escribís</strong> a <a href="mailto:nahuelburdisso@hotmail.com">nahuelburdisso@hotmail.com</a> con la dirección de tu tienda y el comprobante. Las preguntas están en <a href="acceso/">la página de acceso</a>.</li>
+          </ol>
+        </div>
+        <div class="etapa">
+          <h3>Acceso <span aria-hidden="true">→</span></h3>
+          <ol class="pasos" start="3">
+            <li><strong>Me das acceso de solo lectura</strong> autorizando una aplicación desde tu panel de Tiendanube. No necesito tu contraseña y no puedo modificar nada. <a href="acceso/">Paso a paso</a>.</li>
+          </ol>
+        </div>
+        <div class="etapa">
+          <h3>PDF</h3>
+          <ol class="pasos" start="4">
+            <li><strong>Recibís el PDF</strong> en hasta 5 días hábiles desde que tengo el acceso, y una respuesta por mail a tus dudas sobre el informe.</li>
+            <li><strong>Desinstalás la aplicación</strong> cuando quieras y el acceso se corta en ese momento.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion col" id="preguntas" aria-labelledby="h-preguntas">
+      <h2 id="h-preguntas">Preguntas frecuentes</h2>
+      <div class="faq">
+        <details>
+          <summary>¿Necesitás mi contraseña?</summary>
+          <p>No. El acceso es por una aplicación que autorizás vos desde tu panel, con permisos de solo lectura. Nunca me pases tu contraseña.</p>
+        </details>
+        <details>
+          <summary>¿Vas a cambiar algo de mi tienda?</summary>
+          <p>No. Los permisos son de lectura: no puedo editar productos, precios, pedidos ni el diseño.</p>
+        </details>
+        <details>
+          <summary>¿Qué datos leés?</summary>
+          <p>Productos, pedidos, clientes, cupones y envíos. Los uso solo para armar tu informe y los borro al entregarlo.</p>
+        </details>
+        <details>
+          <summary>¿Me garantizás que voy a vender más?</summary>
+          <p>No. El informe te muestra dónde está la oportunidad y cuánto podría valer según un supuesto que podés ver y cambiar. Lo que pase después depende de lo que implementes.</p>
+        </details>
+        <details>
+          <summary>¿Sirve si mi tienda es chica o nueva?</summary>
+          <p>Sirve mejor con historial de ventas. Si tu tienda tiene pocos pedidos, escribime antes de pagar y te digo si vale la pena.</p>
+        </details>
+        <details>
+          <summary>¿Incluye implementar las mejoras?</summary>
+          <p>No, la auditoría es el diagnóstico. Si querés ayuda para implementar, lo cotizamos aparte.</p>
+        </details>
+        <details>
+          <summary>¿Y si todavía no tenés Tiendanube?</summary>
+          <p>Tengo una <a href="migrar-a-tiendanube/">guía para migrar sin perder el SEO</a>.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="seccion cierre" id="cierre" aria-labelledby="h-cierre">
+      <div class="ticket-sombra">
+        <div class="ticket">
+          <h2 id="h-cierre">¿Lo hacemos?</h2>
+          <hr class="corte">
+          <p class="total"><span>TOTAL</span><strong>ARS 99.000</strong></p>
+          <p class="nota">pago único</p>
+          <hr class="corte">
+          <p>Entrega en hasta 5 días hábiles desde el acceso.</p>
+          <div class="acciones">
+            <a class="btn" href="https://mpago.la/28VdXB9" rel="noopener">Pagar con MercadoPago</a>
+            <a class="link-sec" href="acceso/">Cómo me das acceso</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
 </main>
 
-<footer>
+<div class="barra" id="barra" hidden>
+  <strong>ARS 99.000</strong>
+  <a class="btn" href="https://mpago.la/28VdXB9" rel="noopener">Pagar</a>
+  <a href="acceso/">Acceso</a>
+</div>
+
+<footer class="pie-sitio">
   <div class="wrap">
-    Nahuel Burdisso · Tiendanube Partner Silver · <a href="mailto:nahuelburdisso@hotmail.com">nahuelburdisso@hotmail.com</a>
+    <p>Nahuel Burdisso · Tiendanube Partner Silver · <a href="mailto:nahuelburdisso@hotmail.com">nahuelburdisso@hotmail.com</a></p>
+    <nav aria-label="Sitio">
+      <a href="./">Auditoría</a>
+      <a href="acceso/">Cómo dar acceso</a>
+      <a href="migrar-a-tiendanube/">Guía de migración</a>
+      <a href="kit/">Kit para agencias</a>
+      <a href="muestra/informe-muestra-tienda-demo.pdf">Informe de muestra</a>
+    </nav>
   </div>
 </footer>
 </body>
